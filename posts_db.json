@@ -1,0 +1,114 @@
+{
+  "posts": [
+    {
+      "id": "post-1",
+      "content": "am I the only one who writes code comments to talk to their future self like they're a completely different person? 'good luck debugging this, idiot, i'm going to sleep'.",
+      "authorName": "void591",
+      "authorAvatar": "violet",
+      "createdAt": "2026-05-26T02:30:00.000Z",
+      "moodTag": "#midnight",
+      "reactions": {
+        "fire": 18,
+        "clown": 2,
+        "skull": 32,
+        "alien": 4,
+        "heart": 12
+      },
+      "userReactions": {},
+      "commentsCount": 2,
+      "reportsCount": 0,
+      "reporterIds": [],
+      "isPinned": true,
+      "hidden": false
+    },
+    {
+      "id": "post-2",
+      "content": "bro my sleep schedule is so chaotic i saw the sun rising this morning and thought 'wow, beautiful sunset'. i need to touch grass immediately.",
+      "authorName": "ghost472",
+      "authorAvatar": "cyan",
+      "createdAt": "2026-05-26T04:15:00.000Z",
+      "moodTag": "#chaotic",
+      "reactions": {
+        "fire": 24,
+        "clown": 12,
+        "skull": 15,
+        "alien": 2,
+        "heart": 7
+      },
+      "userReactions": {},
+      "commentsCount": 1,
+      "reportsCount": 0,
+      "reporterIds": [],
+      "isPinned": false,
+      "hidden": false
+    },
+    {
+      "id": "post-3",
+      "content": "sometimes i think about how we're basically just complex biological arrangements of stardust staring back at the universe, trying to figure out why we exist. like why did the stardust have to evolve to pay taxes and work 9-to-5s??",
+      "authorName": "pixel884",
+      "authorAvatar": "pink",
+      "createdAt": "2026-05-26T05:40:00.000Z",
+      "moodTag": "#existential",
+      "reactions": {
+        "fire": 8,
+        "clown": 1,
+        "skull": 42,
+        "alien": 18,
+        "heart": 6
+      },
+      "userReactions": {},
+      "commentsCount": 0,
+      "reportsCount": 0,
+      "reporterIds": [],
+      "isPinned": false,
+      "hidden": false
+    },
+    {
+      "id": "post-4",
+      "content": "The absolute fine line between being a highly productive developer and a manic caffeinated script-kiddie completely vanishes after the 3rd blue energy drink of the evening.",
+      "authorName": "cyber999",
+      "authorAvatar": "green",
+      "createdAt": "2026-05-26T08:10:00.000Z",
+      "moodTag": "#funny",
+      "reactions": {
+        "fire": 31,
+        "clown": 4,
+        "skull": 14,
+        "alien": 3,
+        "heart": 10
+      },
+      "userReactions": {},
+      "commentsCount": 0,
+      "reportsCount": 0,
+      "reporterIds": [],
+      "isPinned": false,
+      "hidden": false
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment-1",
+      "postId": "post-1",
+      "content": "this is so real. i literally read my own comment from last month and was offended by how passive-aggressive i was to myself.",
+      "authorName": "neural004",
+      "authorAvatar": "orange",
+      "createdAt": "2026-05-26T02:45:00.000Z"
+    },
+    {
+      "id": "comment-2",
+      "postId": "post-1",
+      "content": "i do the exact same thing but i leave ascii art of clown faces to make it worse.",
+      "authorName": "matrix777",
+      "authorAvatar": "green",
+      "createdAt": "2026-05-26T03:02:00.000Z"
+    },
+    {
+      "id": "comment-3",
+      "postId": "post-2",
+      "content": "sun? never heard of that framework, is it built on rust?",
+      "authorName": "compiler321",
+      "authorAvatar": "pink",
+      "createdAt": "2026-05-26T04:30:00.000Z"
+    }
+  ]
+}

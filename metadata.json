@@ -1,0 +1,6 @@
+{
+  "name": "PANCHI UNDERGROUND",
+  "description": "An aesthetic anonymous Gen-Z social forum and late-night underground discussion board featuring neon styling, mood tags, and live reactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
